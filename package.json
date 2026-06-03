@@ -1,0 +1,17 @@
+{
+  "name": "smartbus-ai-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "backend": ".venv/bin/python -m uvicorn backend.app.main:app --reload --port 8000",
+    "frontend": "npm --prefix frontend run dev",
+    "test:backend": ".venv/bin/python -m pytest backend/tests",
+    "test:e2e": "playwright test",
+    "test": "npm run test:backend && npm run test:e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.3"
+  }
+}
